@@ -1,0 +1,48 @@
+//сериализфция - это преобразование состояния объекта в последовательность данных, пригодная для хранения и передачи
+
+//десереализция - восстановление состояния объекта из ранее сохраненной последовательности данных
+
+#include <fstream>
+#include <iostream>
+
+//std::ifstream - чтение файлов из файла
+//std::ofstream - запись
+//std::fstream - чтение и запись
+
+//std::ios::in - чтение
+//std::ios::out - запись
+//std::ios::app - добавление в конец файла
+//std::ios::trunc - очистка содержимого при открытии
+//std::ios::binary - бинарный режим
+
+int main()
+{
+	std::ifstream file("save.txt");
+	if (!file) 
+	{
+		std::cout << "File opening ERROR!!\n";
+		return 1;
+	}
+	std::ofstream file("save.txt", std::ios::trunc);
+
+	std::ofstream file("history.txt", std::ios::app);
+
+	
+	
+	int level = 5;
+	int strength = 1;
+	int health = 25;
+	int damage = 25;
+
+	if (!(file >> level >> health))
+	{
+		std::cout << "Invalid save file\n";
+		return 1;
+	}
+	
+	file << level << '\n';
+	file << strength << '\n';
+	file << health << '\n';
+	file << damage << '\n';
+	return 0;
+}
