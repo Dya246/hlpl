@@ -1,3 +1,4 @@
+//цельный код на случай особой нужды
 #include <iostream>
 #include <vector>
 #include <memory>
