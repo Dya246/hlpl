@@ -1,4 +1,4 @@
-#include "Wizard.h"
+#include "Wizard.hpp"
 
 Wizard::Wizard()
 {
