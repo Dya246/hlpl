@@ -1,6 +1,7 @@
 #pragma once
 #include <iostream>
 #include <string>
+#include "GameEvent.hpp"
 using namespace std;
 
 //д/зсоздать в draw.io диаграмму данного кода
@@ -12,7 +13,19 @@ using namespace std;
 
 class NPC
 {
+protected:
+    string name{"npc"};
+    unsigned int damage {2};
+    unsigned int health {10};
+    short lvl = 1;
+    unsigned int armor = 5;
+private:
+    bool isEnemy = true;
+    GameEvent* events = nullptr;
 public:
+    void SetEvents (GameEvent& events);
+    virtual ~NPC() = default;
+
     string name{ "npc" };
     unsigned int damage{ 2 };
     unsigned int health{ 5 };
