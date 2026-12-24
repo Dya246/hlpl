@@ -42,7 +42,7 @@ int main()
     }
     Warrior* warrior = new Warrior("друг воина", 5);
     warrior->GetInfo();
-    cout << "начение здоровья: " << warrior->GetHealth() << endl;
+    cout << "значение здоровья: " << warrior->GetHealth() << endl;
     delete warrior;
     warrior = nullptr;
 
