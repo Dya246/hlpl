@@ -1,4 +1,4 @@
-#include "GameStatistics.h"
+#include "GameStatistics.hpp"
 #include <iostream>
 
 void GameStatistics::OnLvlUp(const std::string&, int)
