@@ -1,4 +1,4 @@
-#include "GameEvents.h"
+#include "GameEvents.hpp"
 
 void GameEvents::Subscribe(IGameEventListener& listener)
 {
