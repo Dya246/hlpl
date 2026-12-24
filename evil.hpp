@@ -1,6 +1,6 @@
 #pragma once
 #include <string>
-#include "NPC.h"
+#include "NPC.hpp"
 using namespace std;
 
 class Evil : public NPC
