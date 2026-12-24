@@ -1,7 +1,7 @@
-#include "CharacterCreator.h"
-#include "Warrior.h"
-#include "Wizard.h"
-#include "Paladin.h"
+#include "CharacterCreator.hpp"
+#include "Warrior.hpp"
+#include "Wizard.hpp"
+#include "Paladin.hpp"
 
 unique_ptr<NPC> CreateCharacter(PlayerClass type)
 {
