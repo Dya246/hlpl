@@ -1,4 +1,4 @@
-#include "NPC.h"
+#include "NPC.hpp"
 
 unsigned int NPC::GetDamage()
 {
