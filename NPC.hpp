@@ -1,7 +1,7 @@
 #pragma once
 #include <iostream>
 #include <string>
-#include "GameEvent.hpp"
+#include "GameEvents.hpp"
 using namespace std;
 
 //д/зсоздать в draw.io диаграмму данного кода
