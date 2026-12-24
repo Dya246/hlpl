@@ -1,7 +1,7 @@
 #pragma once
 #include <string>
-#include "Warrior.h"
-#include "Wizard.h"
+#include "Warrior.hpp"
+#include "Wizard.hpp"
 using namespace std;
 
 class Paladin : public Warrior, public Wizard
