@@ -36,27 +36,24 @@ FetchContent_MakeAvailable(imgui-sfml)
 
 
 add_executable(hlpl
-    src/main.cpp
+    main.cpp
 
-    src/core/NPC.cpp
-    src/core/CharacterCreator.cpp
+    NPC.cpp
+    CharacterCreator.cpp
 
-    src/characters/Warrior.cpp
-    src/characters/Evil.cpp
-    src/characters/Wizard.cpp
-    src/characters/Paladin.cpp
-    src/characters/Player.cpp
+    Warrior.cpp
+    Evil.cpp
+    Wizard.cpp
+    Paladin.cpp
+    Player.cpp
 
-    src/events/GameEvents.cpp
-    src/events/GameLog.cpp
-    src/events/GameStatistics.cpp
+    GameEvents.cpp
+    GameLog.cpp
+    GameStatistics.cpp
 )
 
 target_include_directories(hlpl PRIVATE
-    ${CMAKE_CURRENT_SOURCE_DIR}/src
-    ${CMAKE_CURRENT_SOURCE_DIR}/src/core
-    ${CMAKE_CURRENT_SOURCE_DIR}/src/characters
-    ${CMAKE_CURRENT_SOURCE_DIR}/src/events
+    ${CMAKE_CURRENT_SOURCE_DIR}
 )
 
 target_compile_features(hlpl PRIVATE cxx_std_17)
