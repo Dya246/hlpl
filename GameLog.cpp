@@ -1,4 +1,4 @@
-#include "GameLog.h"
+#include "GameLog.hpp"
 #include <iostream>
 
 void GameLog::OnLvlUp(const std::string &name, int lvl)
