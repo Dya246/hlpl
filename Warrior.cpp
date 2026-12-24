@@ -1,4 +1,4 @@
-#include "Warrior.h"
+#include "Warrior.hpp"
 
 Warrior::Warrior()
 {
