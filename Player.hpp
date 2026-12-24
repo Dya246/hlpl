@@ -1,6 +1,6 @@
 #pragma once
 #include <memory>
-#include "NPC.h"
+#include "NPC.hpp"
 using namespace std;
 
 class Player
