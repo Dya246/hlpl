@@ -1,4 +1,4 @@
-#include "Paladin.h"
+#include "Paladin.hpp"
 
 Paladin::Paladin()
 {
