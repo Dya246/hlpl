@@ -1,10 +1,10 @@
 #include <iostream>
 #include <vector>
 #include <memory>
-#include "Player.h"
-#include "Warrior.h"
-#include "Evil.h"
-#include "CharacterCreator.h"
+#include "Player.hpp"
+#include "Warrior.hpp"
+#include "Evil.hpp"
+#include "CharacterCreator.hpp"
 using namespace std;
 
 void TakeDamage(NPC* npc, unsigned int damage)
