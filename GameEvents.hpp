@@ -1,5 +1,5 @@
 #pragma once
-#include "IGameEventListener.h"
+#include "IGameEventListener.hpp"
 #include <vector>
 
 class GameEvents
