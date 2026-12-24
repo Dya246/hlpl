@@ -1,8 +1,8 @@
 #pragma once
 #include <string>
 #include <vector>
-#include "NPC.h"
-#include "Spell.h"
+#include "NPC.hpp"
+#include "Spell.hpp"
 using namespace std;
 
 class Wizard : virtual public NPC
