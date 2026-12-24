@@ -1,8 +1,8 @@
 #pragma once
 #include <string>
 #include <vector>
-#include "NPC.h"
-#include "Weapon.h"
+#include "NPC.hpp"
+#include "Weapon.hpp"
 using namespace std;
 
 class Warrior : virtual public NPC
