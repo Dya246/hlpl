@@ -8,5 +8,5 @@ void GameStatistics::OnLvlUp(const std::string&, int)
 
 void GameStatistics::Show() const
 {
-    std::cout « "Общее количество уровней: " « totalLevelsGained « std::endl;
+    std::cout << "Общее количество уровней: " << totalLevelsGained << std::endl;
 };
